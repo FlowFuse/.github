@@ -41,7 +41,7 @@ nr-project-nodes
 nr-subflow-export
 nr-tables-nodes
 nr-schema-nodes
-nr-questdb
+nr-timeseries-nodes
 nr-tools-plugin
 nr-remote-agent
 product
